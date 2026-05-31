@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ESP-IDF / build outputs
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+*.uf2
+
+# Local config / secrets
+.env
+*.local.toml
+*.local.json
+codex_auth.json
+auth.json
+
+# Logs and generated files
+*.log
+outbox/
+recordings/
+*.wav
+*.pcm
+*.opus
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Vendor clones; prefer submodule/fork strategy later
+vendor/
